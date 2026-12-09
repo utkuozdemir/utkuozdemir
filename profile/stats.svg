@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Utku &#214;zdemir&#39;s GitHub Stats, Rank: A+</title>
-        <desc id="descId">Total Stars Earned: 4203, Total Commits  : 4414, Total PRs: 1943, Total Issues: 396, Contributed to (last year): 43</desc>
+        <desc id="descId">Total Stars Earned: 4204, Total Commits  : 4434, Total PRs: 1950, Total Issues: 397, Contributed to (last year): 44</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 3.849049494004076;
+        stroke-dashoffset: 3.817915361811536;
       }
     }
   
@@ -214,7 +214,7 @@
         x="224.01"
         y="12.5"
         data-testid="issues"
-      >396</text>
+      >397</text>
     </g>
   </g><g transform="translate(0, 100)">
     <g class="stagger" style="animation-delay: 1050ms" transform="translate(25, 0)">
@@ -229,7 +229,7 @@
         x="224.01"
         y="12.5"
         data-testid="contribs"
-      >43</text>
+      >44</text>
     </g>
   </g>
     </svg>
